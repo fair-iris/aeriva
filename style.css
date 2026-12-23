@@ -186,6 +186,21 @@ details[open]{padding-bottom:23px}
 .people{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;border-top:1px solid #9a9ea0;padding-top:30px}
 .people dt{font-size:clamp(1.85rem,2.5vw,3rem);line-height:1.06;font-weight:700;letter-spacing:-.045em}
 .people dd{margin-top:10px}
+.portrait-light{position:absolute;pointer-events:none}
+.people{text-align:center;padding-top:clamp(34px,3.5vw,66px);scroll-margin-top:24px}
+.people>div{min-width:0}
+.portrait{display:block;width:min(78%,clamp(142px,14vw,255px));aspect-ratio:1;position:relative;margin:0 auto clamp(17px,1.55vw,29px);border-radius:50%;overflow:hidden;background:white;outline:1px solid #10111236;outline-offset:4px;isolation:isolate}
+.portrait img{position:absolute;left:0;width:100%;max-width:none;height:auto}
+.portrait-iris img{width:111.8%;left:-5.9%;top:-14.82%}
+.portrait-claire img{width:105.6%;left:-3.33%;top:-11.27%;filter:url(#light-claire)}
+.portrait-kailey img{width:103%;left:-2.32%;top:-11.22%;filter:url(#light-kailey)}
+.portrait-allen img{top:-8.87%;filter:url(#light-allen)}
+.people dd{max-width:26ch;margin-inline:auto;text-wrap:balance;color:var(--sub);line-height:1.4}
+@media(max-width:740px){
+ .portrait{width:min(80%,161px);outline-offset:3px;margin-bottom:16px}
+ .people dd{margin-top:7px;font-size:clamp(.88rem,3.85vw,1rem)}
+ .people dt{font-size:clamp(1.58rem,6.8vw,1.92rem)}
+}
 footer{background:var(--carbon);color:white;padding:6vw 0 0}
 .footer-top img{width:100%}
 .footer-bottom{border-top:1px solid #555a60;padding:32px 0;display:flex;gap:35px;margin-top:5vw;align-items:center}
