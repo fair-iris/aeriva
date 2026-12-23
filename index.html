@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101112">
+<meta name="robots" content="noindex,nofollow">
+<title>AERIVA | Odor-control fabrics for athletic base layers</title>
+<meta name="description" content="AERIVA develops odor-control fabrics for athletic base layers. Discover AERIVA Fresh, our proposed stretch knit, and the AF-01 student prototype.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#material">Skip to the material</a>
+<header class="mast" id="mast">
+ <div class="container mast-inner">
+  <a href="#home" class="brand" aria-label="AERIVA home"><img width="2500" height="290" src="assets/aeriva.svg" alt="AERIVA"></a>
+  <nav id="navigation" aria-label="Primary"><a href="#film">Film</a><a href="#material">The fabric</a><a href="#science">Science</a><a href="#prototype">Prototype</a><a href="#study">Wear study</a><a href="#story">Our story</a><a class="m-link" href="#brands">For brands</a></nav>
+  <div class="utilities"><button type="button" id="motion-control" class="start-stop" aria-label="Pause motion" title="Pause motion"><i aria-hidden="true"></i></button><a href="#brands" class="top-cta">For brands <i class="plus" aria-hidden="true"></i></a>
+   <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open menu"><i></i><i></i></button>
+  </div>
+ </div>
+<div class="reading" aria-hidden="true"></div></header>
+<main>
+<section id="home" class="hero" aria-label="AERIVA Fresh campaign">
+ <div class="storyboard">
+  <picture class="frame showing"><img class="cover" src="assets/sprint.jpg" width="1586" height="992" alt="A runner in a gold base layer sprints under blue lights. AI campaign concept." fetchpriority="high"></picture>
+  <picture class="frame"><img class="cover" src="assets/climb.jpg" width="1536" height="1024" alt="A climber looking up at her next hold. AI campaign concept." loading="lazy"></picture>
+  <picture class="frame"><img class="cover" src="assets/dance.jpg" width="1536" height="1024" alt="A dancer extending his arms in a sunlit studio. AI campaign concept." loading="lazy"></picture>
+ </div>
+ <div class="container canvas">
+  <div class="pitch">
+   <div class="code rule">AERIVA FRESH<span class="wide-term">&nbsp; / &nbsp; Performance textiles</span></div>
+   <h1><span>ODOR </span><br><em>CONTROL.</em></h1>
+   <p>AERIVA develops odor-control fabrics for athletic base layers.</p>
+   <div class="pitch-actions"><a class="button signal" href="#material">Explore the fabric <i class="plus" aria-hidden="true"></i></a><a class="watch-film" href="#film" aria-controls="inside-fresh"><i aria-hidden="true"></i>Watch film</a></div>
+  </div>
+  <div class="hero-foot">
+   <div class="reel" role="group" aria-label="Select campaign image">
+    <button aria-label="Show running" aria-pressed="true"><span>01</span><i></i></button>
+    <button aria-label="Show climbing" aria-pressed="false"><span>02</span><i></i></button>
+    <button aria-label="Show dance" aria-pressed="false"><span>03</span><i></i></button>
+   </div>
+   <div class="scene"><span id="sport" aria-live="off">Running</span><span>AI campaign concept</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="film" class="film-section" aria-labelledby="film-title">
+ <div class="container">
+  <div class="film-intro">
+   <div>
+    <div class="code rule">Inside Fresh &nbsp; / &nbsp; Material film</div>
+    <h2 id="film-title">From shirt to molecule.</h2>
+   </div>
+   <p id="film-description">Follow a loop of yarn down to a single fiber. Could its surface hold an ammonia molecule for a while before releasing it?</p>
+  </div>
+  <figure class="film-main">
+   <div id="film-player" class="film-player" aria-label="Inside Fresh film player" role="group">
+    <div class="film-screen">
+     <video id="inside-fresh" width="1920" height="1080" muted playsinline controls preload="metadata" poster="assets/inside-fresh.jpg" src="assets/inside-fresh.mp4" aria-label="Inside Fresh, a silent animation" aria-describedby="film-description film-note"></video>
+     <button class="film-overlay" type="button" tabindex="-1" aria-hidden="true" hidden><i></i></button>
+    </div>
+    <div class="film-controls" hidden>
+     <button type="button" id="film-toggle" aria-controls="inside-fresh" aria-label="Play film" title="Play film">
+      <svg class="symbol-play" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2 22 12 5 22z"/></svg>
+      <svg class="symbol-pause" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg>
+      <svg class="symbol-replay" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3 2 8l5 5M2 8h11a7 7 0 1 1-6.32 10" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+     </button>
+     <span class="film-clock" id="film-now">00:00</span>
+     <input type="range" id="film-range" min="0" max="1" step=".01" value="0" aria-label="Film position" aria-controls="inside-fresh" disabled>
+     <span class="film-clock" id="film-end">--:--</span>
+     <button type="button" id="film-full" aria-controls="film-player" aria-label="Enter full screen" title="Enter full screen">
+      <svg class="symbol-full" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      <svg class="symbol-exit" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h6V3m6 0v6h6m0 6h-6v6m-6 0v-6H3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+     </button>
+    </div>
+    <div class="film-fallback" hidden>This browser can’t play the film. <a download="AERIVA_Inside_Fresh.mp4">Save the MP4</a></div>
+   </div>
+   <figcaption>
+    <span id="film-note">Concept animation. The proposed mechanism still needs testing in Fresh.</span>
+    <a class="textlink" href="#science">Explore the molecules <i class="plus" aria-hidden="true"></i></a>
+   </figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="material" id="material" aria-labelledby="knit-title">
+ <div class="container duo mat-grid">
+  <div class="mat-info">
+   <p class="code rule">The fabric &nbsp; / &nbsp; In development</p>
+   <h2 id="knit-title">AERIVA Fresh</h2>
+   <p class="intro">One knit, collar to cuffs.</p>
+   <p>We’re developing a stretch jersey for sportswear brands. The same blend would go into every piece of a training top, including the neckband and cuffs. A factory could keep a familiar pattern without adding seams.</p>
+   <div class="recipe">
+    <div class="code split"><span>Target blend</span><span>150 <span class="units">g/m²</span></span></div>
+    <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+    <dl class="fibers">
+     <div><dt>Functional polyimide (PI)</dt><dd>3%</dd></div>
+     <div><dt>Polyester</dt><dd>89%</dd></div>
+     <div><dt>Elastane</dt><dd>8%</dd></div>
+    </dl>
+   </div>
+   <details class="fold"><summary>Why start at 3%?<i class="plus"></i></summary>
+    <p>We set aside 5.40 g of functional PI for a reference size with 180 g of cut fabric. That gives us 3% by dry fiber mass. At 2%, the same top uses 3.60 g. The extra 1.80 g earns its place only if wearers notice a difference.</p>
+    <a class="textlink" href="#study">Compare the blends</a>
+   </details>
+   <a class="textlink molecular-link" href="#science">Explore the molecules<i class="plus"></i></a>
+  </div>
+  <figure class="macro" data-detail="0">
+   <img class="cover" loading="lazy" src="assets/knit.jpg" width="1536" height="1024" alt="Gold knit and a flat seam, shown in an AI textile study.">
+   <button type="button" class="zoom" data-gallery="material" aria-label="View knit detail"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5M7 10.5h7M10.5 7v7"/></svg></button>
+   <div class="scale-controls" role="group" aria-label="Explore textile structure"><button type="button" data-scale="0" aria-pressed="true">Fabric</button><button type="button" data-scale="1" aria-pressed="false">Loops</button><button type="button" data-scale="2" aria-pressed="false">Yarn</button></div>
+   <img class="cover" loading="lazy" src="assets/knit.webp" width="1536" height="1024" alt="Knit loops highlighted in gold." aria-hidden="true">
+   <img class="cover" loading="lazy" src="assets/yarn.webp" width="1536" height="1024" alt="Close view of individual filaments in a bundle of yarn." aria-hidden="true">
+   <figcaption><span class="code">AI textile study</span><span id="scale-note" aria-live="polite">A single stretch jersey for the whole top.</span></figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="question" aria-labelledby="why">
+ <div class="container">
+ <div class="story-photo"><img src="assets/invitation.jpg" loading="lazy" class="cover" width="1536" height="1024" alt="Two friends sitting at a café after a run, illustrated for the campaign."><span class="tag">AI campaign concept</span></div>
+ <div class="question-text">
+  <div class="code rule">30 minutes after training</div>
+  <h2 id="why">A dry shirt can <br>still smell.</h2>
+  <p>A friend texts, “We saved you a seat.” Your shirt feels dry. You check the collar before you say yes. That pause is why we started AERIVA.</p>
+  <div class="figure"><strong>36%</strong><span>of adults surveyed in four Chinese cities named activities after exercise as a time they noticed clothing odor.</span></div>
+  <button class="cite" type="button" data-modal="sources">Polygiene &amp; Ipsos China, 2025 · 1,800 adults aged 20–45</button>
+ </div>
+ </div>
+</section>
+
+<section id="science" class="science" aria-labelledby="chemistry">
+ <div class="container">
+  <div class="code rule">Material science &nbsp; / &nbsp; Interactive lab</div>
+  <div class="lab-top">
+    <h2 id="chemistry">Inside the fiber.</h2>
+    <p>Can a change in the yarn keep more odor molecules out of the air? Explore the chemistry behind our test.</p>
+  </div>
+  <div class="specimen">
+   <div class="switch-row" role="group" aria-label="Choose a structure or run the surface demonstration">
+    <button data-lens="0" type="button" aria-pressed="true">Imide group</button>
+    <button data-lens="1" type="button" aria-pressed="false">Ammonia</button>
+    <button data-lens="2" type="button" aria-pressed="false">Isovaleric acid</button>
+    <button data-lens="3" type="button" aria-pressed="false"><i class="play-icon" aria-hidden="true"></i>Surface demo</button>
+   </div>
+   <div class="lab-body">
+    <div class="viewer">
+     <div class="lab-ui"><div id="lab-marker" class="code">3D model</div><button class="start-stop" id="lab-run" type="button" aria-label="Pause model" title="Pause model"><i aria-hidden="true"></i></button></div>
+     <div class="space">
+      <canvas id="molecular" role="img" tabindex="0" aria-label="N-phenylphthalimide. Rotate using the arrow keys or drag."></canvas>
+      <i></i><i></i><i></i><i></i>
+     </div>
+     <div class="lab-bottom"><div id="rotate"><svg width="28" height="22" viewBox="0 0 30 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><ellipse cx="15" cy="12" rx="13" ry="5"/><circle cx="15" cy="12" r="9"/><circle cx="26" cy="14.5" r="2" fill="currentColor"/></svg><span>Drag to rotate</span></div>
+       <button type="button" id="highlight" aria-pressed="false">Show group</button>
+       <button type="button" id="reset-pose">Reset view</button>
+       <div id="lab-time" hidden><input type="range" min="0" max="1000" value="0" aria-label="Surface demonstration progress"></div>
+     </div>
+    </div>
+    <div class="lab-info">
+     <div id="model-label" class="code">Polyimide &nbsp; / &nbsp; Structure</div>
+     <div class="lab-text" aria-live="polite" aria-atomic="true">
+      <h3 id="model-name">An imide group</h3>
+      <div id="formula">–C(=O)–N(R)–C(=O)–</div>
+      <div id="gases" role="group" aria-label="Molecule in the surface demo" hidden>
+       <button type="button" data-gas="1" aria-label="Ammonia">NH₃</button>
+       <button type="button" data-gas="2" aria-label="Isovaleric acid">C₅H₁₀O₂</button>
+      </div>
+      <p id="model-copy">Polyimides contain repeating imide groups. Find the blue nitrogen between two carbons, each double-bonded to a red oxygen. This small molecule shows that connection.</p>
+     </div>
+     <div id="demo-control" hidden>
+      <div class="phases" role="group" aria-label="Select demo stage">
+       <button type="button" data-point="0">Contact</button>
+       <button type="button" data-point="1">Hold</button>
+       <button type="button" data-point="2">Release</button>
+      </div>
+      <div id="phase-note">A molecule in the air can reach the fiber surface.</div>
+     </div>
+     <div class="legend-atoms" aria-label="Atom colors"><span data-el="C">Carbon</span><span data-el="N">Nitrogen</span><span data-el="O">Oxygen</span><span data-el="H">Hydrogen</span></div>
+     <p id="model-note">N-phenylphthalimide illustrates a common imide structure. The complete chemistry of the fiber in Fresh may differ.</p>
+     <button id="next-model" type="button">Explore ammonia<i class="plus"></i></button>
+    </div>
+   </div>
+  </div>
+  <div class="takeaway"><strong>What would count as evidence?</strong><p>We’ll compare the amount of each compound left in the air above matched knits, then ask wearers whether they notice less odor. A lower gas reading alone can’t tell us what someone will smell.</p><a href="#study" class="textlink">See the wear study</a></div>
+ </div>
+</section>
+
+<section class="proto" id="prototype" aria-labelledby="sample-title">
+ <div class="container">
+  <div class="split topline"><div class="code rule">The prototype</div><div class="code">AF-01 &nbsp; / &nbsp; Long sleeve</div></div>
+  <div class="duo proto-grid">
+   <div class="product">
+    <div class="modes" role="group" aria-label="View the prototype or planned knit coverage">
+     <button data-view="real" aria-pressed="true">Prototype</button>
+     <button data-view="front" aria-pressed="false">Front</button>
+     <button data-view="back" aria-pressed="false">Back</button>
+    </div>
+    <figure class="art">
+     <img src="assets/af01.png" alt="Student-made gold AF-01 on a dress form." id="preview" loading="lazy">
+     <figcaption id="caption" class="code" aria-live="polite">AF-01 &nbsp; / &nbsp; Team photograph</figcaption>
+    </figure>
+    <button class="zoom" type="button" aria-label="Enlarge the current view" data-gallery="prototype"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/></svg></button>
+   </div>
+   <div class="sample-copy">
+    <h2 id="sample-title">From roll <br>to wearer.</h2>
+    <p class="intro" id="view-title">AF-01, our first prototype.</p>
+    <p id="view-desc">Our student team made this top to show the cut and construction. Its composition is unverified. Fresh will be tested in the next build.</p>
+    <p class="contribution">Our partner, Yan Yang, brings PI expertise and experience making sportswear. We designed the Fresh blend and a way to trace each cut piece from the roll to a wearer’s verdict.</p>
+    <div class="step-list">
+     <details class="fold"><summary>How could the fabric work?<i class="plus"></i></summary><p>A shirt can hold odor compounds and release them later. We want to find out whether adding functional PI to the yarn reduces how much ammonia and isovaleric acid enter the surrounding air. Each compound needs its own test.</p><a class="textlink" href="#science">Explore the molecules</a></details>
+     <details class="fold"><summary>Why change the yarn?<i class="plus"></i></summary><p>Brands can already choose a finish such as <a class="source-inline" href="https://www.heiq.com/news-events/news/updated-heiq-fresh-product-portfolio" target="_blank" rel="noopener noreferrer">HeiQ Fresh FFL</a>. We want to try functional PI in the yarn itself. The question for a buyer is whether wearers prefer it to the fabric they have now, at a cost the brand can accept.</p></details>
+     <details class="fold"><summary>How do we track a roll?<i class="plus"></i></summary><p>We plan to label swatches from the left, center and right of each roll. We’ll link each position to the cut pieces, lab measurements and coded wear records. A weak spot triggers a batch review even when the average looks good.</p><div class="swatches"><span>Left</span><span>Center</span><span>Right</span></div></details>
+    </div>
+    <a class="textlink" download href="assets/aeriva-swatch-card.pdf">Download the swatch card <small>PDF</small></a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="study" id="study" aria-labelledby="study-title">
+ <div class="container">
+  <div class="code rule">Study design &nbsp; / &nbsp; Planned comparisons</div>
+  <div class="study-top"><h2 id="study-title">Can you feel <br>the difference?</h2>
+   <p>One pattern, four tops. We’ll hold knit structure, weight and finish constant for A, B and C. A brand’s own fabric gives us a real purchasing decision to test.</p>
+  </div>
+  <div class="trial">
+   <div class="comparison" role="group" aria-label="Choose what to compare with C">
+    <button type="button" class="match" aria-pressed="false" data-vs="A"><b>A</b><span>0% PI</span><small>No PI</small></button>
+    <button type="button" class="match" aria-pressed="true" data-vs="B"><b>B</b><span>2% PI</span><small>Lower dose</small></button>
+    <button type="button" class="match" aria-pressed="false" data-vs="D"><b>D</b><span>Brand fabric</span><small>Current knit</small></button>
+   </div>
+   <div class="pair">
+    <figure><img loading="lazy" src="assets/front-gold.svg" alt="C, the proposed whole-shirt Fresh knit"><figcaption><b>C</b> 3% PI<span>5.40 g PI</span></figcaption></figure>
+    <span class="vs">VS</span>
+    <figure><img loading="lazy" src="assets/front-steel.svg" alt="Comparison top"><figcaption><b id="opponent">B</b> <span id="against">2% PI</span><span id="pi-grams">3.60 g PI</span></figcaption></figure>
+   </div>
+   <div class="rationale" aria-live="polite"><span class="code" id="match-id">C vs B &nbsp; / &nbsp; Dose</span><h3 id="q-title">Is another 1.80 g worth it?</h3><p id="q-answer">If 2% and 3% perform equally well, we’ll retest the lower dose against both the zero-PI knit and the brand’s current fabric.</p></div>
+  </div>
+  <p class="study-key">Design targets for a 180 g reference cut. Colors identify options in this diagram. Trial tops would carry neutral codes.</p>
+  <div class="protocol">
+   <div class="phase"><div class="code">Lab plan &nbsp; / &nbsp; Weeks 1–4</div><h3>30 washes</h3><p>Test ammonia and isovaleric acid separately against blanks before washing and after 30 washes. Check airflow, drying speed, stretch recovery and skin-contact safety.</p></div>
+   <div class="phase"><div class="code">Wear plan &nbsp; / &nbsp; Weeks 5–10</div><h3>16 volunteers</h3><p>After safety checks, 16 consenting adults would each wear four coded tops, each washed 30 times. They’d rate odor and comfort from 0 to 10 at the finish and 30 minutes later.</p></div>
+   <div class="phase"><div class="code">Decision &nbsp; / &nbsp; Weeks 11–16</div><h3>11 of 16</h3><p>At 30 minutes, at least 11 wearers must score C at least one point lower for odor with no loss of comfort. C must pass separately against A, B and D before we test a second batch.</p></div>
+  </div>
+  <button class="line-button" type="button" data-modal="protocol">Read the test plan<i class="plus"></i></button>
+ </div>
+</section>
+
+<section class="field" aria-label="Base layer design in motion">
+ <div class="runway">
+   <figure><img src="assets/pace.jpg" alt="Running on an outdoor track" loading="lazy" class="cover"><figcaption>Last lap.</figcaption></figure>
+   <figure><img src="assets/court.jpg" alt="Resting with a basketball by the court" loading="lazy" class="cover"><figcaption>Final whistle.</figcaption></figure>
+   <figure><img src="assets/commute.jpg" alt="Riding the train in the gold base layer" loading="lazy" class="cover"><figcaption>Next stop.</figcaption></figure>
+ </div>
+ <div class="container split field-info"><div class="code">AF-01 in motion</div><span class="code">AI campaign concepts</span></div>
+</section>
+
+<section class="partners" id="brands" aria-labelledby="partners-title">
+ <div class="container duo partners-grid">
+  <div class="partner-info">
+   <div class="code rule">For sportswear brands</div>
+   <h2 id="partners-title">Try it on your pattern.</h2>
+   <p>Start with a long sleeve that already fits. Bring your pattern, current fabric and cost ceiling. We’ll compare comfort, odor after washing and cutting yield by size before recommending a switch.</p>
+   <p>We plan to sell Fresh by the kilogram with roll IDs and test records. Our goal in China is to review three patterns and secure one paid style trial.</p>
+   <button class="button ink" type="button" data-modal="calculator">Compare fabric costs<i class="plus"></i></button>
+   <a class="textlink" download href="assets/aeriva-sample-quote.pdf">Download the sample worksheet <small>PDF</small></a>
+   <p class="buyer-note">Ask your factory for two quotes on the same pattern. Use one sheet per size and fabric.</p>
+  </div>
+  <figure class="pack"><img class="cover" src="assets/fold.jpg" alt="A folded gold base layer with an AERIVA band on a blue plinth." loading="lazy"><figcaption class="tag">AI packaging concept</figcaption></figure>
+ </div>
+</section>
+
+<section class="story" id="story" aria-labelledby="story-title">
+ <div class="container">
+ <div class="code rule">Our story &nbsp; / &nbsp; Student founders</div>
+ <h2 id="story-title">“We saved you <br>a seat.”</h2>
+ <div class="duo values">
+  <p>We started with the awkward moment between practice and meeting friends. A spare shirt helps if you have time and somewhere to change. We wondered what the fabric itself could do.</p>
+  <p>We want athletes to feel comfortable joining friends after training. For brands, we want every roll of fabric to come with evidence they can check. If their current knit performs better, we’ll recommend keeping it.</p>
+ </div>
+ <dl class="people">
+   <div><dt>Iris</dt><dd>Athlete and brand interviews</dd></div>
+   <div><dt>Claire</dt><dd>Knit design and fabric use</dd></div>
+   <div><dt>Kailey</dt><dd>Samples and coded wear trials</dd></div>
+   <div><dt>Allen</dt><dd>Cutting yield and costs</dd></div>
+ </dl>
+ </div>
+</section>
+</main>
+<footer><div class="container">
+ <div class="footer-top"><a href="#home" aria-label="AERIVA home"><img src="assets/aeriva.svg" width="2500" height="290" alt="AERIVA"></a></div>
+ <div class="footer-bottom"><div class="code">Performance textiles</div>
+ <button type="button" data-modal="sources">Research &amp; credits</button><button type="button" data-modal="disclosure">AI disclosure</button><a href="#home">Back to top</a></div>
+</div></footer>
+
+<dialog id="gallery" aria-label="Full image view"><button class="close" aria-label="Close image"><i class="plus"></i></button><figure><img alt="" id="full-img"><figcaption class="code" id="full-cap"></figcaption></figure></dialog>
+
+<dialog id="protocol" aria-labelledby="pro-title"><div class="inner">
+ <div class="modal-nav"><div class="code">AERIVA Fresh / Trial design</div><button type="button" class="close" aria-label="Close"><i class="plus"></i></button></div>
+ <h2 id="pro-title">What has to hold up?</h2>
+ <p>These are the conditions we set before testing Fresh. Lab results and wearer ratings are still to come.</p>
+ <h3>Across the roll</h3><p>Test swatches from the left, center and right of each roll at 0 and 30 washes. For each gas at both wash points, we want C’s mean reduction to beat A by at least ten percentage points and B by at least five. Allow at most ten points of loss after washing. Investigate a miss at any position.</p>
+ <h3>Against the skin</h3><p>Look for at least 90% of A’s airflow and drying rate, stretch recovery within five percentage points and dimensional changes within ±3%. Obtain independent skin-contact clearance before anyone wears a sample.</p>
+ <h3>Through a workout</h3><p>Each volunteer would try one coded top per day for four workouts, giving us 64 sessions in all. Each top would have 30 washes before wear. Balance the order and record heat, effort and any clues to fabric identity. Ask about the whole shirt first, then the front, back, sleeves and underarms.</p>
+ <h3>Half an hour later</h3><p>For each comparison, count a success only when the same person reports at least one point less odor on C and equal or better comfort. Count missing pairs as misses. Eleven successes out of sixteen is our threshold for each comparison.</p>
+ <h3>Beyond a score</h3><p>Track odor-related changes of shirt per 100 comparable workouts and whether athletes skip plans. A small pilot can guide another batch. Wider claims need more wearers and repeated tests.</p>
+ <a class="textlink" download href="assets/aeriva-swatch-card.pdf">Download the swatch card <small>PDF</small></a>
+</div></dialog>
+
+<dialog id="calculator" aria-labelledby="calc-title"><div class="inner">
+ <div class="modal-nav"><div class="code">For brands / Planning tool</div><button type="button" class="close" aria-label="Close"><i class="plus"></i></button></div>
+ <h2 id="calc-title">What would it cost to switch?</h2>
+ <p>Estimate your fabric spend in RMB for one reference size. We allow 210 g per top including cutting waste, at RMB 100/kg. A new style adds a one-time RMB 1,000 fee.</p>
+ <form id="calc">
+  <div class="inputs"><label>Tops in run<input type="number" min="1" max="1000000" required step="1" name="tops" value="1400" inputmode="numeric"></label><label>Current fabric cost per top (RMB)<input type="number" step="0.01" min="0" max="100000" name="current" inputmode="decimal" placeholder="Include cutting waste"></label></div>
+  <fieldset><legend>Style</legend><label><input type="radio" name="kind" value="new" checked><span>New style</span></label><label><input type="radio" name="kind" value="repeat"><span>Repeat order</span></label></fieldset>
+  <div class="results" aria-live="polite">
+   <div><span>Fabric required</span><output id="kg">294 kg</output></div>
+   <div><span>Fresh fabric + style fee</span><output id="total">RMB 30,400</output></div>
+   <div><span>Fresh cost per top</span><output id="unit">RMB 21.71</output></div>
+   <div class="change"><span>Change per top</span><output id="delta">Enter current cost</output></div>
+   <div class="change"><span>Change for run</span><output id="run-delta">—</output></div>
+  </div>
+  <p role="status" id="invalid"></p>
+  <div class="split action-row"><button type="reset" class="textlink">Reset</button><button type="button" class="button ink" id="save-cost">Save estimate <small>CSV</small></button></div>
+ </form>
+ <details class="fold"><summary>What does RMB 45 cover?<i class="plus"></i></summary><p>Our AF-01 manufacturing ceiling includes RMB 21 for fabric, 18 for cutting and sewing, and 6 for trims and inspection. It excludes style fees, development and lab work. The factory still needs to confirm the new blend and cutting yield.</p></details>
+ <p class="note">Planning estimate only. The calculation holds sewing and trims constant. The reference pattern uses 180 g net. We’ll need measured yield and a supplier quote for your size run. Entries stay on this device.</p>
+</div></dialog>
+<dialog id="sources" aria-labelledby="sources-title"><div class="inner">
+ <div class="modal-nav"><div class="code">AERIVA / Research</div><button type="button" class="close" aria-label="Close"><i class="plus"></i></button></div>
+ <h2 id="sources-title">Research &amp; credits</h2>
+ <h3>After exercise</h3>
+ <p>Polygiene &amp; Ipsos China, <cite>China Odor Control &amp; Garment Care Insights</cite> (2025), PDF pp. 4, 6 and 11. The survey covered 1,800 adults aged 20–45 in four Chinese cities. The 36% figure describes situations involving clothing odor. Willingness to pay needs a separate test. Report held by the team.</p>
+ <h3>Why test drying and odor separately?</h3>
+ <p>The <a href="https://www.consumer.org.hk/en/press-release/525-sports-wear" target="_blank" rel="noopener noreferrer">Hong Kong Consumer Council</a> measured 13% to 75% ammonia reduction across 15 men’s sports T-shirts and tested drying separately. The range describes those shirts only.</p>
+ <p><a href="https://doi.org/10.1108/IJCST-05-2013-0064" target="_blank" rel="noopener noreferrer">McQueen et al. (2014)</a> studied odor retention in cotton and polyester after wear and washing. We still need to test the Fresh blend itself.</p>
+ <h3>Molecular models &amp; surface demo</h3>
+ <p>The imide example uses <a href="https://pubchem.ncbi.nlm.nih.gov/compound/68215" target="_blank" rel="noopener noreferrer">PubChem CID 68215</a>. The illustration shows a small molecule containing an imide group. It does not identify the polymer or its active sites in Fresh. See the <a href="https://publications.iupac.org/pac/pdf/2009/pdf/8106x1131.pdf#page=28" target="_blank" rel="noopener noreferrer">IUPAC definitions of polymer classes</a>.</p>
+ <p>Computed structures adapted from the NIST Chemistry WebBook, SRD 69, for <a href="https://webbook.nist.gov/cgi/cbook.cgi?ID=C7664417" target="_blank" rel="noopener noreferrer">ammonia</a> and <a href="https://webbook.nist.gov/cgi/cbook.cgi?ID=C503742" target="_blank" rel="noopener noreferrer">isovaleric acid</a>. NIST collection © 2016 U.S. Secretary of Commerce. Models use illustrative colors and separate scales.</p>
+ <p><a href="https://pubmed.ncbi.nlm.nih.gov/39552794/" target="_blank" rel="noopener noreferrer">McQueen, Eyres &amp; Laing (2024)</a> examined how textiles take up and release odor compounds. <a href="https://cris.unibo.it/handle/11585/817883" target="_blank" rel="noopener noreferrer">Papadopoulou et al. (2016)</a> studied an ammonia sensor made from a PI film. Neither study tested this knit. The animated path illustrates one possible process, with no prediction of capture rate or duration.</p>
+ <h3>Planned methods</h3>
+ <p>Method references for a lab to review include <a href="https://www.iso.org/standard/75934.html" target="_blank" rel="noopener noreferrer">ISO 6330</a> for washing, <a href="https://www.iso.org/standard/59538.html" target="_blank" rel="noopener noreferrer">ISO 17299-2</a> for ammonia and <a href="https://www.iso.org/standard/59539.html" target="_blank" rel="noopener noreferrer">ISO 17299-3</a> for isovaleric acid.</p>
+ <h3>Project credits</h3>
+ <p>Our student team made AF-01 and provided the prototype photograph. Yan Yang of Beijing Jinlun Wode contributed PI expertise. Our sample cost target comes from planning with Superfresh. We will seek a new factory quote for Fresh.</p>
+ <p>The AERIVA identity kit supplies the artwork and campaign concepts. All campaign scenes and textile studies are AI-generated illustrations. People depicted are fictional. Our prototype photograph is labeled separately.</p>
+ <p>Typefaces licensed under the SIL Open Font License. <a download href="assets/space-grotesk-license.txt">Space Grotesk</a> and <a download href="assets/ibm-plex-mono-license.txt">IBM Plex Mono</a>.</p>
+</div></dialog>
+<dialog id="disclosure" aria-labelledby="ai-title"><div class="inner">
+ <div class="modal-nav"><div class="code">AERIVA / Credits</div><button type="button" class="close" aria-label="Close"><i class="plus"></i></button></div>
+ <h2 id="ai-title">AI disclosure</h2>
+ <p>OpenAI ChatGPT (Codex), 23 December 2026. Our team made the AF-01 prototype and provided project notes, a photo of the prototype, lab reports on reference fabrics and cost estimates. We used ChatGPT to find sources, draft, edit and translate text, create diagrams and model costs. We also considered its suggestions for blend ratios, sampling methods and test plans.</p>
+ <p>OpenAI generated the campaign concepts and textile close-ups. ChatGPT (Codex) assisted with the site’s design, writing, interactive molecular models, animation and code.</p>
+</div></dialog>
+</body>
+</html>
